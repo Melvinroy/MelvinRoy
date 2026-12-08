@@ -14,6 +14,10 @@ These days, a lot of that curiosity goes into **LLM workflows and agentic system
 
 I also keep coming back to **open-source models, local agents, GPU inference, and robotics**. Different ways of exploring the same curiosity: how intelligence becomes something useful in the world.
 
+## Article experiments
+
+[Code and reproducibility notes](experiments/) for experiments on Inside the Machine.
+
 ## Things I am building
 
 ### [Outreach Intelligence](https://github.com/Melvinroy/Outreach)
